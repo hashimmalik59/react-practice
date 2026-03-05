@@ -1,0 +1,32 @@
+.profile-card {
+    border: 1px solid #000;
+    width: 40%;
+    height: 70vh;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-info {
+    font-size: .9rem;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-info p {
+    text-align: justify;
+}
+
+.profile-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.profile-skills .skill {
+    border-radius: 5px;
+    padding: 2px 5px;
+}
